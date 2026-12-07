@@ -5,7 +5,7 @@
 <td>
 <img width="825px" height="1">
 <p>• I build applied AI systems.</p>
-<p>• My background spans electrical engineering, robotics, computer vision, and cloud architecture.</p>
+<p>• My background spans electrical engineering, robotics (computer vision), and cloud architecture.</p>
 <p>• My current interests focus on how agents use tools, reason over data, and work alongside people to solve complex (useful) challenges.</p>
 <p>• Outside of work: I enjoy running 🏃 snowboarding 🏂 boxing 🥊 and watching/playing fútbol ⚽.</p>
 </td>
