@@ -1,6 +1,6 @@
 # francisco 'cisco' zabala
 
-Applied AI engineer at Google with a background in electrical engineering, robotics (computer vision), and multi-cloud architecture. I hold the complete active certification suites across both Google Cloud and AWS ([Credly](https://www.credly.com/users/datasith)), and my current work focuses on how agents use tools, reason over data, and collaborate with people on real-world problems.
+Applied AI engineer at Google with a background in electrical engineering, robotics (computer vision), and multi-cloud architecture. My current work focuses on how agents use tools, reason over data, and collaborate with people on real-world problems.
 
 Outside of work: running 🏃, snowboarding 🏂, boxing 🥊, and fútbol ⚽.
 
