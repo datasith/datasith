@@ -2,7 +2,7 @@
 
 Applied AI engineer at Google with a background in electrical engineering, robotics (computer vision), and multi-cloud architecture. I hold the complete active certification suites across both Google Cloud and AWS ([Credly](https://www.credly.com/users/datasith)), and my current work focuses on how agents use tools, reason over data, and collaborate with people on real-world problems.
 
-Outside of work: running, snowboarding, boxing, and fútbol.
+Outside of work: running 🏃, snowboarding 🏂, boxing 🥊, and fútbol ⚽.
 
 <p>
   <a href="https://datasith.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/portfolio-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/portfolio-light.svg" alt="datasith.com" width="118" height="30"></picture></a>&nbsp;
@@ -14,18 +14,29 @@ Outside of work: running, snowboarding, boxing, and fútbol.
   <a href="mailto:zabala@caltech.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/email-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/email-light.svg" alt="Email" width="74" height="30"></picture></a>
 </p>
 
-## Applied AI & Open Source
+## Applied AI
 
-| Project | Focus | Stack |
+| Demo | Focus | Stack |
 | :--- | :--- | :--- |
-| [**gcp-agentic-ai-samples**](https://github.com/datasith/gcp-agentic-ai-samples) | Multi-agent reference architectures on Gemini Enterprise, ADK, A2A, MCP, and evals | Python, Terraform |
-| [**world-cup-2026-research**](https://github.com/datasith/world-cup-2026-research) | Pre-registered computational study on 32-to-48-team FIFA World Cup tournament design | Python, Monte Carlo |
-| [**Ai_Tips_ESP8266**](https://github.com/datasith/Ai_Tips_ESP8266)<br>[**Ai_Ardulib_SSD1306**](https://github.com/datasith/Ai_Ardulib_SSD1306) | Embedded C++ tutorials and SSD1306 OLED Arduino library (260+ combined stars) | C++, Arduino |
-| [**Ai_Demos_RPi**](https://github.com/datasith/Ai_Demos_RPi) | Hardware interfacing and electronics demos for Raspberry Pi (80+ stars) | Python, Hardware |
+| [**Cross-Platform 3P A2A Interop**](https://github.com/datasith/gcp-agentic-ai-samples/tree/main/01-cross-platform-3p-a2a-interop) | Bidirectional 3P SaaS agent to GCP Agent Runtime interoperability via A2A, OIDC WIF, Agent Registry, Agent Gateway, and Model Armor | Python, Terraform |
+| [**Agent Platform Evaluation Flywheel**](https://github.com/datasith/gcp-agentic-ai-samples/tree/main/02-agent-platform-evaluation-flywheel) | Continuous ADK agent evaluation with Metric Registry, synthetic user simulation, loss clusters, CI/CD ship gates, and OTel GenAI | Python, Terraform |
 
-## Robotics & Computer Vision Research
+## Research
 
 <table>
+  <tr>
+    <td valign="top">
+      <h3>Whole-Body <em>Drosophila</em> Escape Takeoff Biomechanics</h3>
+      <p>Simulated ground-to-air lateral escapes in MuJoCo using the articulated <code>flybody</code> model to test how pre-jump posture, middle-leg synergy, stance width, and foot friction govern steering and stability.</p>
+      <p><strong>Preprint</strong></p>
+      <ul>
+        <li>Zabala, F. A., <a href="https://doi.org/10.64898/2026.12.07.772038">Lean before you leap: posture, stance width, and steering limits in a whole-body <em>Drosophila</em> model</a>, <em>bioRxiv</em>, 2026.</li>
+      </ul>
+    </td>
+    <td valign="top" width="244" align="center">
+      <img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/img/sim_flybody_takeoff.jpg" alt="MuJoCo flybody Drosophila escape takeoff simulation" width="220">
+    </td>
+  </tr>
   <tr>
     <td valign="top">
       <h3>Studying Robot-Fly Visual Interactions</h3>
