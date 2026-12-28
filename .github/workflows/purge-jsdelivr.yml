@@ -1,0 +1,38 @@
+name: Purge jsDelivr CDN on main
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'datasith-resume.pdf'
+      - 'assets/**'
+      - 'img/**'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge updated @main assets from jsDelivr
+        env:
+          EVENT_PATH: ${{ github.event_path }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "Purging @main/datasith-resume.pdf"
+            curl -fsS -- "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/datasith-resume.pdf"
+            echo ""
+            exit 0
+          fi
+          jq -r '.commits[] | (.added + .modified + .removed)[]' "$EVENT_PATH" | sort -u | while IFS= read -r path; do
+            case "$path" in
+              *[!a-zA-Z0-9._/-]*) continue ;;
+              datasith-resume.pdf|assets/*|img/*)
+                echo "Purging @main/${path}"
+                curl -fsS -- "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${path}" || true
+                echo ""
+                ;;
+            esac
+          done

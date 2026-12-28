@@ -1,5 +1,8 @@
 *.log
 .*
+!.gitignore
+!.github/
+!.github/**
 datasith-cover-letter.eps
 datasith-cover-letter.pdf
 francisco-zabala-resume.pdf
