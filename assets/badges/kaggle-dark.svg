@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="30" viewBox="0 0 82 30" role="img" aria-label="Kaggle">
+  <title>Kaggle</title>
+  <rect x="0.5" y="0.5" width="81" height="29" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(10, 8)"><path d="M3.6 1.4h1.75v5.65L9.4 3.4h2.25L7.3 7.35l4.65 5.25H9.6L6.05 8.45l-0.7 0.65v3.5H3.6V1.4z" fill="#20BEFF"/></g>
+  <text x="31" y="19.3" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1">Kaggle</text>
+</svg>

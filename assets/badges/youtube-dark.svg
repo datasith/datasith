@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="30" viewBox="0 0 92 30" role="img" aria-label="YouTube">
+  <title>YouTube</title>
+  <rect x="0.5" y="0.5" width="91" height="29" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(10, 8)"><rect x="0.4" y="2.1" width="13.2" height="9.8" rx="2.6" fill="#FF0033"/><polygon points="5.7,4.7 5.7,9.3 9.7,7.0" fill="#FFFFFF"/></g>
+  <text x="31" y="19.3" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1">YouTube</text>
+</svg>

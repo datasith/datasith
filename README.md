@@ -1,110 +1,77 @@
-## Hi, I am Cisco `<@datasith>`.
+# francisco "cisco" zabala
 
-<div>
-<table><tr>
-<td>
-<img width="825px" height="1">
-<p>• I build applied AI systems.</p>
-<p>• My background spans electrical engineering, robotics (computer vision), and cloud architecture.</p>
-<p>• My current interests focus on how agents use tools, reason over data, and work alongside people to solve complex (useful) challenges.</p>
-<p>• Outside of work: I enjoy running 🏃 snowboarding 🏂 boxing 🥊 and watching/playing fútbol ⚽.</p>
-</td>
-</tr>
-</table>
-</div>
+Applied AI engineer at Google with a background in electrical engineering, robotics (computer vision), and multi-cloud architecture. I hold the complete active certification suites across both Google Cloud and AWS ([Credly](https://www.credly.com/users/datasith)), and my current work focuses on how agents use tools, reason over data, and collaborate with people on real-world problems.
 
-[![Gmail Badge](https://img.shields.io/badge/CONTACT-FFFFFF?message=contact&style=for-the-badge&logo=gmail&logoColor=red&link=mailto:zabala@caltech.edu)](mailto:zabala@caltech.edu)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/datasith)
-[![Kaggle](https://img.shields.io/badge/KAGGLE-FFFFFF?style=for-the-badge&logo=kaggle&logoColor=blue)](https://kaggle.com/thedatasith)
-[![YouTube](https://img.shields.io/badge/YOUTUBE-white?style=for-the-badge&logo=youtube&logoColor=red)](https://youtube.com/datasith)
-[![Resume](https://img.shields.io/badge/RESUME-gray?style=for-the-badge&logo=adobeacrobatreader&logoColor=EC1C24)](https://github.com/datasith/datasith/blob/main/datasith-resume.pdf)
+Outside of work: running, snowboarding, boxing, and fútbol.
 
-### Selected Projects
-<table><tr>
-  <td>
-    <h3>:robot: Studying Robot-Fly Visual Interactions</h3>
-    <p>Together with <a href="https://github.com/peterpolidoro">@peterpolidoro</a>, we built a real-time, vision-based controlled, XY-stage to move a magnet within a chamber to study visually mediated responses of <i>walking</i> fruit flies.</p>
-    <p>
-      <p>Publications:</p>
-      <ul>
-        <li>
-          Zabala et al.,           
-          <a href="https://www.cell.com/current-biology/fulltext/S0960-9822(12)00577-5">A simple strategy for detecting moving objects</a>,
-          <i>Current Biology (Cell Press)</i>, 2012.
-        </li>
-      </ul>
-    </p>
-  </td>
-  <td>
-    <img src="img/rig_flyatar.jpg" alt="Flyatar Robot-Fly Interactions Rig" width="400px">
-  </td>
-</tr><tr>   
-  <td>
-    <h3>:mosquito: Tracking Insect Wings and Body Kinematics</h3>
-    <p>I built a 3D, high-speed video, auto-capture rig to observe visually mediated responses of <i>flying</i> fruit flies. The responses were elicited by a self-triggered LED chamber surrounding the flight volume. 
-    </p>
-    <p>
-      <p>Publications:</p>
-      <ul>
-        <li>
-          Fontaine, Zabala et al.,           
-          <a href="https://journals.biologists.com/jeb/article/212/9/1307/19160/Wing-and-body-motion-during-flight-initiation-in">Wing and body motion during flight</a>,
-          <i>Journal of Exp. Bio.</i>, 2009.
-        </li>
-      </ul>
-    </p>
-  </td>
-  <td>
-    <img src="img/rig_flytrax.jpg" alt="Flytrax Motion Capture Rig" width="400px">
-  </td>
-</tr><tr> 
-  <td>
-    <h3>:racing_car: Team Caltech - DARPA Urban Challenge</h3>
-    <p>Together with fellow students, post-docs, and professors, we built an autonomous ground vehicle capable of maneuvering a 60 mile course in a mock urban environment in under 6 hours.</p>
-    <p>
-      <p>Publications:</p>
-      <ul>
-        <li>
-          Burdick et al.,           
-          <a href="http://users.cms.caltech.edu/~murray/preprints/bur+07-dgc.pdf">Sensing, navigation and reasoning</a>, 
-          <i>DARPA Technical Report</i>, 2007.
-        </li>
-      </ul>
-      <p>Articles:</p>
-      <ul>
-        <li>
-          Zabala, F.,
-          <a href="https://medium.com/@datasith/how-to-fall-in-love-with-computer-vision-4f899ff51ecd">How to fall in love with CV</a>,
-          <i>Medium</i>, 2022 (last accessed).
-        </li>
-      </ul>    
-    </p>    
-    
-  </td>
-  <td>
-    <img src="img/team_caltech.jpg" alt="Team Caltech at DGC '08" width="400px">
-  </td>
-</tr></table>
+<p>
+  <a href="https://datasith.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/portfolio-dark.svg"><img src="assets/badges/portfolio-light.svg" alt="datasith.com" height="30"></picture></a>
+  <a href="https://github.com/datasith/datasith/blob/main/datasith-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/resume-dark.svg"><img src="assets/badges/resume-light.svg" alt="Resume" height="30"></picture></a>
+  <a href="https://www.linkedin.com/in/datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin-dark.svg"><img src="assets/badges/linkedin-light.svg" alt="LinkedIn" height="30"></picture></a>
+  <a href="https://scholar.google.com/citations?user=mXM-mKoAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/scholar-dark.svg"><img src="assets/badges/scholar-light.svg" alt="Google Scholar" height="30"></picture></a>
+  <a href="https://www.kaggle.com/thedatasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/kaggle-dark.svg"><img src="assets/badges/kaggle-light.svg" alt="Kaggle" height="30"></picture></a>
+  <a href="https://www.youtube.com/@datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/youtube-dark.svg"><img src="assets/badges/youtube-light.svg" alt="YouTube" height="30"></picture></a>
+  <a href="mailto:zabala@caltech.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/email-dark.svg"><img src="assets/badges/email-light.svg" alt="Email" height="30"></picture></a>
+</p>
 
-### Tools and Tech
+## Applied AI & Open Source
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**gcp-agentic-ai-samples**](https://github.com/datasith/gcp-agentic-ai-samples) | Multi-agent reference architectures on Gemini Enterprise, ADK, A2A, MCP, and evals | Python, Terraform |
+| [**world-cup-2026-research**](https://github.com/datasith/world-cup-2026-research) | Pre-registered computational study on 32-to-48-team FIFA World Cup tournament design | Python, Monte Carlo |
+| [**Ai_Tips_ESP8266**](https://github.com/datasith/Ai_Tips_ESP8266)<br>[**Ai_Ardulib_SSD1306**](https://github.com/datasith/Ai_Ardulib_SSD1306) | Embedded C++ tutorials and SSD1306 OLED Arduino library (260+ combined stars) | C++, Arduino |
+| [**Ai_Demos_RPi**](https://github.com/datasith/Ai_Demos_RPi) | Hardware interfacing and electronics demos for Raspberry Pi (80+ stars) | Python, Hardware |
+
+## Robotics & Computer Vision Research
+
 <table>
   <tr>
-    <td>• Languages</td> 
-    <td><img src="https://img.shields.io/badge/Python-0077B5?style=for-the-badge&logo=python&logoColor=white">
-    <img src="https://img.shields.io/badge/C%2B%2B-0077B5?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-    <img src="https://img.shields.io/badge/MATLAB-0077B5?style=for-the-badge&logo=MATLAB&logoColor=white">
-    <img src="https://img.shields.io/badge/mysql-0077B5?style=for-the-badge&logo=mysql&logoColor=white">      
-    <img src="https://img.shields.io/badge/JavaScript-0077B5?style=for-the-badge&logo=JavaScript&logoColor=white"></td>
+    <td valign="top">
+      <h3>Studying Robot-Fly Visual Interactions</h3>
+      <p>Together with <a href="https://github.com/peterpolidoro">@peterpolidoro</a>, built a real-time, vision-controlled magnetic XY stage to study visually mediated behavioral responses of <em>walking</em> fruit flies.</p>
+      <p><strong>Publication</strong></p>
+      <ul>
+        <li>Zabala et al., <a href="https://doi.org/10.1016/j.cub.2012.05.024">A simple strategy for detecting moving objects</a>, <em>Current Biology (Cell Press)</em>, 2012.</li>
+      </ul>
+    </td>
+    <td valign="top" width="244" align="center">
+      <img src="img/rig_flyatar.jpg" alt="Flyatar Robot-Fly Interactions Rig" width="220">
+    </td>
   </tr>
   <tr>
-    <td>• Platforms</td> 
-    <td><img src="https://img.shields.io/badge/Amazon_AWS-0077B5?style=for-the-badge&logo=amazon-aws&logoColor=white">
-    <img src="https://img.shields.io/badge/Google_Cloud-0077B5?style=for-the-badge&logo=google-cloud&logoColor=white"></td>
-  </tr>    
+    <td valign="top">
+      <h3>3D Insect Wing &amp; Body Kinematics</h3>
+      <p>Built a self-triggered, high-speed 3D multi-camera auto-capture rig inside an LED visual arena to track visually mediated flight initiation in <em>flying</em> fruit flies.</p>
+      <p><strong>Publication</strong></p>
+      <ul>
+        <li>Fontaine, Zabala et al., <a href="https://doi.org/10.1242/jeb.025379">Wing and body motion during flight initiation in Drosophila</a>, <em>Journal of Experimental Biology</em>, 2009.</li>
+      </ul>
+    </td>
+    <td valign="top" width="244" align="center">
+      <img src="img/rig_flytrax.jpg" alt="Flytrax 3D Motion Capture Rig" width="220">
+    </td>
+  </tr>
   <tr>
-    <td>• Utilities</td>
-    <td><img src="https://img.shields.io/badge/Linux-0077B5?style=for-the-badge&logo=Linux&logoColor=white">          
-    <img src="https://img.shields.io/badge/LaTeX-0077B5?style=for-the-badge&logo=LaTeX&logoColor=white">
-    <img src="https://img.shields.io/badge/Git-0077B5?style=for-the-badge&logo=git&logoColor=white"></td>
+    <td valign="top">
+      <h3>Team Caltech: DARPA Urban Challenge</h3>
+      <p>Built an autonomous ground vehicle with Caltech students, postdocs, and faculty to navigate a 60-mile mock urban course in under 6 hours.</p>
+      <p><strong>Publications &amp; Writing</strong></p>
+      <ul>
+        <li>Burdick et al., <a href="https://www.cds.caltech.edu/~murray/preprints/bur+07-dgc.pdf">Sensing, navigation and reasoning</a>, <em>DARPA Technical Report</em>, 2007.</li>
+        <li>Zabala, F., <a href="https://medium.com/@datasith/how-to-fall-in-love-with-computer-vision-4f899ff51ecd">How to fall in love with computer vision</a>, <em>Medium</em>, 2022.</li>
+      </ul>
+    </td>
+    <td valign="top" width="244" align="center">
+      <img src="img/team_caltech.jpg" alt="Team Caltech DARPA Urban Challenge" width="220">
+    </td>
   </tr>
 </table>
+
+## Stack & Domains
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, TypeScript / JavaScript, SQL, MATLAB, LaTeX |
+| **AI & Cloud** | Vertex AI, Gemini Enterprise, ADK, MCP, A2A, Google Cloud, AWS, PyTorch, TensorFlow |
+| **Systems & Hardware** | Linux, Docker, Terraform, Git, Computer Vision, Embedded Systems (Raspberry Pi, ESP8266) |

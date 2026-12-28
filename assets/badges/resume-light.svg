@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="30" viewBox="0 0 86 30" role="img" aria-label="Resume">
+  <title>Resume</title>
+  <rect x="0.5" y="0.5" width="85" height="29" rx="4" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(10, 8)"><path d="M3 1.5h5.2L11.5 4.8V12.5H3z" fill="none" stroke="#57606A" stroke-width="1.3" stroke-linejoin="round"/><path d="M8.2 1.5v3.3h3.3" fill="none" stroke="#57606A" stroke-width="1.2" stroke-linejoin="round"/><line x1="4.8" y1="7.4" x2="9.6" y2="7.4" stroke="#57606A" stroke-width="1.2" stroke-linecap="round"/><line x1="4.8" y1="9.9" x2="8.4" y2="9.9" stroke="#57606A" stroke-width="1.2" stroke-linecap="round"/></g>
+  <text x="31" y="19.3" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="-0.1">Resume</text>
+</svg>
