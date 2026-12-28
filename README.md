@@ -1,17 +1,17 @@
-# francisco "cisco" zabala
+# francisco 'cisco' zabala
 
 Applied AI engineer at Google with a background in electrical engineering, robotics (computer vision), and multi-cloud architecture. I hold the complete active certification suites across both Google Cloud and AWS ([Credly](https://www.credly.com/users/datasith)), and my current work focuses on how agents use tools, reason over data, and collaborate with people on real-world problems.
 
 Outside of work: running, snowboarding, boxing, and fútbol.
 
 <p>
-  <a href="https://datasith.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/portfolio-dark.svg"><img src="assets/badges/portfolio-light.svg" alt="datasith.com" height="30"></picture></a>
-  <a href="https://github.com/datasith/datasith/blob/main/datasith-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/resume-dark.svg"><img src="assets/badges/resume-light.svg" alt="Resume" height="30"></picture></a>
-  <a href="https://www.linkedin.com/in/datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin-dark.svg"><img src="assets/badges/linkedin-light.svg" alt="LinkedIn" height="30"></picture></a>
-  <a href="https://scholar.google.com/citations?user=mXM-mKoAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/scholar-dark.svg"><img src="assets/badges/scholar-light.svg" alt="Google Scholar" height="30"></picture></a>
-  <a href="https://www.kaggle.com/thedatasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/kaggle-dark.svg"><img src="assets/badges/kaggle-light.svg" alt="Kaggle" height="30"></picture></a>
-  <a href="https://www.youtube.com/@datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/youtube-dark.svg"><img src="assets/badges/youtube-light.svg" alt="YouTube" height="30"></picture></a>
-  <a href="mailto:zabala@caltech.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/email-dark.svg"><img src="assets/badges/email-light.svg" alt="Email" height="30"></picture></a>
+  <a href="https://datasith.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/portfolio-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/portfolio-light.svg" alt="datasith.com" width="118" height="30"></picture></a>&nbsp;
+  <a href="https://github.com/datasith/datasith/blob/main/datasith-resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/resume-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/resume-light.svg" alt="Resume" width="86" height="30"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/linkedin-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/linkedin-light.svg" alt="LinkedIn" width="92" height="30"></picture></a>&nbsp;
+  <a href="https://scholar.google.com/citations?user=mXM-mKoAAAAJ&hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/scholar-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/scholar-light.svg" alt="Google Scholar" width="86" height="30"></picture></a>&nbsp;
+  <a href="https://www.kaggle.com/thedatasith"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/kaggle-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/kaggle-light.svg" alt="Kaggle" width="82" height="30"></picture></a>&nbsp;
+  <a href="https://www.youtube.com/@datasith"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/youtube-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/youtube-light.svg" alt="YouTube" width="92" height="30"></picture></a>&nbsp;
+  <a href="mailto:zabala@caltech.edu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/email-dark.svg"><img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/assets/badges/email-light.svg" alt="Email" width="74" height="30"></picture></a>
 </p>
 
 ## Applied AI & Open Source
@@ -36,7 +36,7 @@ Outside of work: running, snowboarding, boxing, and fútbol.
       </ul>
     </td>
     <td valign="top" width="244" align="center">
-      <img src="img/rig_flyatar.jpg" alt="Flyatar Robot-Fly Interactions Rig" width="220">
+      <img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/img/rig_flyatar.jpg" alt="Flyatar Robot-Fly Interactions Rig" width="220">
     </td>
   </tr>
   <tr>
@@ -49,7 +49,7 @@ Outside of work: running, snowboarding, boxing, and fútbol.
       </ul>
     </td>
     <td valign="top" width="244" align="center">
-      <img src="img/rig_flytrax.jpg" alt="Flytrax 3D Motion Capture Rig" width="220">
+      <img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/img/rig_flytrax.jpg" alt="Flytrax 3D Motion Capture Rig" width="220">
     </td>
   </tr>
   <tr>
@@ -63,7 +63,7 @@ Outside of work: running, snowboarding, boxing, and fútbol.
       </ul>
     </td>
     <td valign="top" width="244" align="center">
-      <img src="img/team_caltech.jpg" alt="Team Caltech DARPA Urban Challenge" width="220">
+      <img src="https://cdn.jsdelivr.net/gh/datasith/datasith@main/img/team_caltech.jpg" alt="Team Caltech DARPA Urban Challenge" width="220">
     </td>
   </tr>
 </table>
